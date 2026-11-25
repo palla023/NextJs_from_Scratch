@@ -1,0 +1,7 @@
+{
+  "eslint.workingDirectories": [
+    { "directory": "01-starting-project", "changeProcessCWD": true },
+    { "directory": "00-react-essentials-for-nextjs", "changeProcessCWD": true },
+    { "directory": "02-foodies-project", "changeProcessCWD": true }
+  ]
+}

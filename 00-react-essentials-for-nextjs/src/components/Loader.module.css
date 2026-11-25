@@ -1,0 +1,27 @@
+.fallback {
+  text-align: center;
+  margin: 2rem auto;
+}
+
+.fallback p {
+  margin: 0;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.spinner {
+  width: 2rem;
+  height: 2rem;
+  margin: 0 auto 1rem;
+  border: 3px solid rgba(230, 221, 249, 0.3);
+  border-top-color: #e6ddf9;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
