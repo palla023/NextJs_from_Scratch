@@ -159,6 +159,12 @@ ul {
   width: 100%;
 }
 
+.fullscreen-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
 .modal h2,
 .modal h1 {
   margin: 0;
